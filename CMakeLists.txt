@@ -4,7 +4,7 @@
     But Abstractions don't care and Models can't understand!!
                                             - Lul, Practicality
  ]]
-cmake_minimum_required(VERSION 3.4)
+# cmake_minimum_required(VERSION 4.0)
 
 find_package(OpenGL REQUIRED)
 
