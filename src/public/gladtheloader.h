@@ -661,7 +661,7 @@ extern "C" {
 
 	static int open_libgl(void)
 	{
-		libgl = dlopen("libGL.so.1", RTLD_LAZY | RTLD_LOCAL);
+        libgl;// = dlopen("libGL.so.1", RTLD_LAZY | RTLD_LOCAL);
 		if (!libgl)
 			return GL3W_ERROR_LIBRARY_OPEN;
 		*(void**)(&glx_get_proc_address) = dlsym(libgl, "glXGetProcAddressARB");
